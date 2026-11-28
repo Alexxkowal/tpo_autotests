@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="185.331" timestamp="2026-11-26T16:34:49.434585+03:00" hostname="aleks-kovalev"><testcase classname="autotest.test_login" name="test_login_success" time="56.793" /><testcase classname="autotest.test_login" name="test_login_rejected[empty-email]" time="8.649" /><testcase classname="autotest.test_login" name="test_login_rejected[empty-password]" time="19.515" /><testcase classname="autotest.test_login" name="test_login_rejected[invalid-email-format]" time="3.747" /><testcase classname="autotest.test_login" name="test_login_rejected[unknown-account]" time="6.007" /><testcase classname="autotest.test_login" name="test_login_rejected[wrong-password]" time="4.876" /><testcase classname="autotest.test_order_e2e" name="test_order_creation" time="83.268"><failure message="playwright._impl._errors.TimeoutError: Timeout 45000ms exceeded while waiting for event &quot;response&quot;">page = &lt;Page url='https://www.materik-m.ru/shop/tsement_m500_d0_tsemros_evrotsement_tsem_i_42_5n_50kg/'&gt;
+
+&gt;   ???
+
+/Users/artem/code/homework/4 COURSE/tpo/automation-project/autotest/test_order_e2e.py:38: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+ui/shop_pages.py:57: in add_to_cart
+    with self.page.expect_response(
+.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py:85: in __exit__
+    self._event.value
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = &lt;playwright._impl._sync_base.EventInfo object at 0x10bc70980&gt;
+
+    @property
+    def value(self) -&gt; T:
+        while not self._future.done():
+            self._sync_base._dispatcher_fiber.switch()
+        asyncio._set_running_loop(self._sync_base._loop)
+        exception = self._future.exception()
+        if exception:
+&gt;           raise exception
+E           playwright._impl._errors.TimeoutError: Timeout 45000ms exceeded while waiting for event "response"
+
+.venv/lib/python3.14/site-packages/playwright/_impl/_sync_base.py:59: TimeoutError</failure></testcase></testsuite></testsuites>
